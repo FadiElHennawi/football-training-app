@@ -1,0 +1,153 @@
+body{
+    font-family: "Montserrat", sans-serif;
+}
+#title{
+    color: #1e1b1b;
+    background-color: #E3FF00;
+    padding-left: 15%;
+    padding-right: 15%;
+}
+#h1{
+    font-size: 3.5rem;
+    font-family: "Montserrat-Black";
+    line-height: 1.5;
+}
+.container-fluid{
+    padding: 3% 15%;
+}
+/* Navigation bar */
+#navbar{
+    padding: 0 0 4.5rem;
+    border-radius: 10px;
+}
+.navbar-brand{
+    font-family: "Ubuntu", sans-serif;
+    font-size: 2.5rem;
+    font-weight: bold;
+}
+#nav-brand1{
+    font-size: 2.5rem;
+    color: #1e1b1b;
+}
+.nav-item{
+    padding: 0 18px;
+    color: #1e1b1b;
+}
+.nav-link{
+    font-size: 1.2rem;
+    font-family: "Montserrat-Light";
+}
+.navbar-dark{
+    border-radius: 10px;
+}
+/*Download Buttons*/
+.download-button{
+    margin: 5% 3% 5% 0;
+}
+/*Title Image*/
+.title-image{
+    width: 30%;
+    transform: rotate(25deg);
+    position: absolute !important;
+   
+}
+@media (max-width:1028px){
+    #title{
+        text-align: center;
+        display: flex !important;
+        flex-direction: column !important;
+    }
+    .title-image{
+        transform: rotate(0) !important;
+        position: relative !important;
+        width: 100% !important;
+    }
+}
+/*Features section*/
+#features{
+    padding: 7% 15%; 
+    background-color: #fff; 
+    position: relative;
+    z-index: 1; 
+    display: flex !important;
+    flex-direction: row !important;
+    justify-content: center;
+}
+#features>*{
+    width:35%;
+    margin:auto;
+}
+.feature-box>*{
+    width:100%;
+    margin:0 auto;
+}
+.mawze{
+    text-align: center !important;
+    margin: 5% auto !important;
+}
+@media screen and (max-width:850px){
+    #features{
+        flex-direction: column !important;
+    }
+}
+.feature-box{
+    text-align: center;
+    padding: 5%;
+    display: flex;
+    flex-direction: column;
+}
+#h3{
+    font-family: "Montserrat-Bold";
+    font-weight: bolder;
+}
+p{
+    color: #8f8f8f;
+}
+.icon{
+    color: #E3FF00;
+    margin: 1rem;
+}
+.icon:hover{
+    color: yellow;
+}
+/*Testimonials*/
+#testimonials{
+    text-align: center;
+    background-color: black;
+    color: #E3FF00;
+}
+#h2{
+    font-family: "Montserrat-Bold";
+    font-size: 3.5rem;
+    line-height: 1.5;
+    color: #fff;
+}
+.testimonial-image{
+    width: 10%;
+    border-radius: 100%;
+    margin: 20px;
+    margin-left: 100px;
+}
+#press{
+    background-color: #E3FF00;
+    text-align: center;
+    padding-bottom: 3%;
+}
+.press-logo{
+    width: 13%;
+    margin: 30px 20px 50px;
+}
+.carousel-item{
+    padding: 7% 15%;
+}
+/*pricinng*/
+#pricing{
+    padding: 100px;
+    text-align: center;
+}
+#pricing-column{
+    padding: 3% 2%;
+}
+#pricing-par{
+    margin-left: 10px;
+}
